@@ -1,0 +1,9 @@
+name: ai-agent-task-scheduler
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pytest>=8.0
+  - pip
+  - pip:
+      - -e .

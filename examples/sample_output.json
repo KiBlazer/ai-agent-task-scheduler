@@ -1,0 +1,14 @@
+{
+  "execution_batches": [
+    ["fetch_user_context"],
+    ["generate_answer"],
+    ["check_safety", "summarize_trace"]
+  ],
+  "critical_path_seconds": 14,
+  "task_statuses": {
+    "fetch_user_context": "completed",
+    "generate_answer": "completed",
+    "check_safety": "completed",
+    "summarize_trace": "completed"
+  }
+}

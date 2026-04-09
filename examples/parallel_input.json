@@ -1,0 +1,22 @@
+{
+  "tasks": [
+    {
+      "id": "fetch_profile",
+      "type": "data_fetch",
+      "estimated_seconds": 2,
+      "dependencies": []
+    },
+    {
+      "id": "fetch_history",
+      "type": "data_fetch",
+      "estimated_seconds": 5,
+      "dependencies": []
+    },
+    {
+      "id": "generate_plan",
+      "type": "llm_call",
+      "estimated_seconds": 7,
+      "dependencies": ["fetch_profile", "fetch_history"]
+    }
+  ]
+}
